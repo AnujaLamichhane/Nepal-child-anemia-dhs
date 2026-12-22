@@ -1,0 +1,9 @@
+venv/
+data/
+.ipynb_checkpoints/
+__pycache__/
+*.dta
+*.DTA
+*.zip
+*.sav
+*.dat
